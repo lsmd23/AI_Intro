@@ -1,0 +1,1838 @@
+    config = AlphaZeroConfig(
+        n_train_iter=200,
+        n_match_train=20,
+        n_match_update=20,
+        n_match_eval=20,
+        max_queue_length=160000,
+        update_threshold=0.501,
+        n_search=240,
+        temperature=1.0,
+        C=1.0,
+        checkpoint_path="checkpoint/mlp_7x7_3layers_exfeat_4",
+    )
+    model_training_config = ModelTrainingConfig(
+        epochs=10, batch_size=128, lr=0.0001, weight_decay=0.001
+    )
+    model_config = BaseNetConfig(linear_hidden=[256, 128])
+
+------ Start Self-Play Iteration 1 ------
+[AlphaZeroParallel] Finished 20 episodes (8980 examples) in 4.490s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 8980
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 1 in 14.784s ------
+
+------ Start Self-Play Iteration 2 ------
+[AlphaZeroParallel] Finished 20 episodes (9740 examples) in 4.253s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 18720
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win4, last_win16, draw0; win_rate=0.200
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 2 in 13.335s ------
+
+------ Start Self-Play Iteration 3 ------
+[AlphaZeroParallel] Finished 20 episodes (9910 examples) in 5.021s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 28630
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win4, last_win16, draw0; win_rate=0.200
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 3 in 14.798s ------
+
+------ Start Self-Play Iteration 4 ------
+[AlphaZeroParallel] Finished 20 episodes (9090 examples) in 4.300s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 37720
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win1, last_win19, draw0; win_rate=0.050
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 4 in 13.197s ------
+
+------ Start Self-Play Iteration 5 ------
+[AlphaZeroParallel] Finished 20 episodes (8320 examples) in 4.159s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 46040
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win0, last_win19, draw1; win_rate=0.000
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 5 in 16.437s ------
+
+------ Start Self-Play Iteration 6 ------
+[AlphaZeroParallel] Finished 20 episodes (10310 examples) in 4.361s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 56350
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win1, last_win19, draw0; win_rate=0.050
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 6 in 15.144s ------
+
+------ Start Self-Play Iteration 7 ------
+[AlphaZeroParallel] Finished 20 episodes (9560 examples) in 4.369s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 65910
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win2, last_win18, draw0; win_rate=0.100
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 7 in 16.998s ------
+
+------ Start Self-Play Iteration 8 ------
+[AlphaZeroParallel] Finished 20 episodes (7900 examples) in 4.058s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 73810
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win2, last_win18, draw0; win_rate=0.100
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 8 in 20.102s ------
+
+------ Start Self-Play Iteration 9 ------
+[AlphaZeroParallel] Finished 20 episodes (9870 examples) in 4.496s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 83680
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win4, last_win16, draw0; win_rate=0.200
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 9 in 20.066s ------
+
+------ Start Self-Play Iteration 10 ------
+[AlphaZeroParallel] Finished 20 episodes (9360 examples) in 3.906s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 93040
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win6, last_win14, draw0; win_rate=0.300
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 10 in 22.014s ------
+
+------ Start Self-Play Iteration 11 ------
+[AlphaZeroParallel] Finished 20 episodes (9820 examples) in 5.111s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 102860
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win2, last_win18, draw0; win_rate=0.100
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 11 in 21.991s ------
+
+------ Start Self-Play Iteration 12 ------
+[AlphaZeroParallel] Finished 20 episodes (7300 examples) in 3.225s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 110160
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win11, last_win9, draw0; win_rate=0.550
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win16, lose3, draw1
+[EVALUATION RESULT]:(first)  win9, lose0, draw1
+[EVALUATION RESULT]:(second) win7, lose3, draw0
+------ Finished Self-Play Iteration 12 in 27.178s ------
+
+------ Start Self-Play Iteration 13 ------
+[AlphaZeroParallel] Finished 20 episodes (7640 examples) in 4.493s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 117800
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win11, last_win7, draw2; win_rate=0.611
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win19, lose1, draw0
+[EVALUATION RESULT]:(first)  win10, lose0, draw0
+[EVALUATION RESULT]:(second) win9, lose1, draw0
+------ Finished Self-Play Iteration 13 in 30.467s ------
+
+------ Start Self-Play Iteration 14 ------
+[AlphaZeroParallel] Finished 20 episodes (7680 examples) in 3.943s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 125480
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win12, last_win7, draw1; win_rate=0.632
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win19, lose1, draw0
+[EVALUATION RESULT]:(first)  win10, lose0, draw0
+[EVALUATION RESULT]:(second) win9, lose1, draw0
+------ Finished Self-Play Iteration 14 in 30.139s ------
+
+------ Start Self-Play Iteration 15 ------
+[AlphaZeroParallel] Finished 20 episodes (8100 examples) in 3.848s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 133580
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win3, last_win11, draw6; win_rate=0.214
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 15 in 26.408s ------
+
+------ Start Self-Play Iteration 16 ------
+[AlphaZeroParallel] Finished 20 episodes (8070 examples) in 3.778s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 141650
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win8, last_win11, draw1; win_rate=0.421
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 16 in 29.403s ------
+
+------ Start Self-Play Iteration 17 ------
+[AlphaZeroParallel] Finished 20 episodes (6890 examples) in 3.353s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 148540
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win6, last_win11, draw3; win_rate=0.353
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 17 in 29.527s ------
+
+------ Start Self-Play Iteration 18 ------
+[AlphaZeroParallel] Finished 20 episodes (8510 examples) in 5.114s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 157050
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win8, last_win11, draw1; win_rate=0.421
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 18 in 32.132s ------
+
+------ Start Self-Play Iteration 19 ------
+[AlphaZeroParallel] Finished 20 episodes (8040 examples) in 3.615s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win6, last_win13, draw1; win_rate=0.316
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 19 in 30.292s ------
+
+------ Start Self-Play Iteration 20 ------
+[AlphaZeroParallel] Finished 20 episodes (8030 examples) in 4.167s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win9, last_win10, draw1; win_rate=0.474
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 20 in 32.417s ------
+
+------ Start Self-Play Iteration 21 ------
+[AlphaZeroParallel] Finished 20 episodes (7470 examples) in 3.687s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win9, last_win9, draw2; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 21 in 30.851s ------
+
+------ Start Self-Play Iteration 22 ------
+[AlphaZeroParallel] Finished 20 episodes (7640 examples) in 3.644s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win7, last_win11, draw2; win_rate=0.389
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 22 in 30.767s ------
+
+------ Start Self-Play Iteration 23 ------
+[AlphaZeroParallel] Finished 20 episodes (9090 examples) in 3.683s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win11, last_win6, draw3; win_rate=0.647
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win19, lose0, draw1
+[EVALUATION RESULT]:(first)  win9, lose0, draw1
+[EVALUATION RESULT]:(second) win10, lose0, draw0
+------ Finished Self-Play Iteration 23 in 33.080s ------
+
+------ Start Self-Play Iteration 24 ------
+[AlphaZeroParallel] Finished 20 episodes (7810 examples) in 5.017s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win7, last_win7, draw6; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 24 in 31.125s ------
+
+------ Start Self-Play Iteration 25 ------
+[AlphaZeroParallel] Finished 20 episodes (6900 examples) in 3.260s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win6, draw4; win_rate=0.625
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win17, lose3, draw0
+[EVALUATION RESULT]:(first)  win9, lose1, draw0
+[EVALUATION RESULT]:(second) win8, lose2, draw0
+------ Finished Self-Play Iteration 25 in 32.442s ------
+
+------ Start Self-Play Iteration 26 ------
+[AlphaZeroParallel] Finished 20 episodes (6510 examples) in 3.009s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win8, last_win6, draw6; win_rate=0.571
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win20, lose0, draw0
+[EVALUATION RESULT]:(first)  win10, lose0, draw0
+[EVALUATION RESULT]:(second) win10, lose0, draw0
+------ Finished Self-Play Iteration 26 in 31.293s ------
+
+------ Start Self-Play Iteration 27 ------
+[AlphaZeroParallel] Finished 20 episodes (6140 examples) in 2.996s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win7, last_win6, draw7; win_rate=0.538
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win18, lose1, draw1
+[EVALUATION RESULT]:(first)  win10, lose0, draw0
+[EVALUATION RESULT]:(second) win8, lose1, draw1
+------ Finished Self-Play Iteration 27 in 31.585s ------
+
+------ Start Self-Play Iteration 28 ------
+[AlphaZeroParallel] Finished 20 episodes (7000 examples) in 2.931s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win7, last_win9, draw4; win_rate=0.438
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 28 in 28.084s ------
+
+------ Start Self-Play Iteration 29 ------
+[AlphaZeroParallel] Finished 20 episodes (6660 examples) in 3.122s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win7, last_win8, draw5; win_rate=0.467
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 29 in 28.401s ------
+
+------ Start Self-Play Iteration 30 ------
+[AlphaZeroParallel] Finished 20 episodes (6930 examples) in 3.123s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win8, last_win5, draw7; win_rate=0.615
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win19, lose1, draw0
+[EVALUATION RESULT]:(first)  win9, lose1, draw0
+[EVALUATION RESULT]:(second) win10, lose0, draw0
+------ Finished Self-Play Iteration 30 in 33.514s ------
+
+------ Start Self-Play Iteration 31 ------
+[AlphaZeroParallel] Finished 20 episodes (6760 examples) in 3.267s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win14, last_win2, draw4; win_rate=0.875
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win19, lose0, draw1
+[EVALUATION RESULT]:(first)  win10, lose0, draw0
+[EVALUATION RESULT]:(second) win9, lose0, draw1
+------ Finished Self-Play Iteration 31 in 30.972s ------
+
+------ Start Self-Play Iteration 32 ------
+[AlphaZeroParallel] Finished 20 episodes (6600 examples) in 2.723s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win6, last_win8, draw6; win_rate=0.429
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 32 in 26.213s ------
+
+------ Start Self-Play Iteration 33 ------
+[AlphaZeroParallel] Finished 20 episodes (5960 examples) in 2.665s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win5, last_win4, draw11; win_rate=0.556
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win20, lose0, draw0
+[EVALUATION RESULT]:(first)  win10, lose0, draw0
+[EVALUATION RESULT]:(second) win10, lose0, draw0
+------ Finished Self-Play Iteration 33 in 29.862s ------
+
+------ Start Self-Play Iteration 34 ------
+[AlphaZeroParallel] Finished 20 episodes (5900 examples) in 2.366s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win3, last_win7, draw10; win_rate=0.300
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 34 in 26.988s ------
+
+------ Start Self-Play Iteration 35 ------
+[AlphaZeroParallel] Finished 20 episodes (5740 examples) in 2.184s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win8, last_win2, draw10; win_rate=0.800
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win19, lose0, draw1
+[EVALUATION RESULT]:(first)  win10, lose0, draw0
+[EVALUATION RESULT]:(second) win9, lose0, draw1
+------ Finished Self-Play Iteration 35 in 29.373s ------
+
+------ Start Self-Play Iteration 36 ------
+[AlphaZeroParallel] Finished 20 episodes (6170 examples) in 3.377s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win7, last_win10, draw3; win_rate=0.412
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 36 in 26.218s ------
+
+------ Start Self-Play Iteration 37 ------
+[AlphaZeroParallel] Finished 20 episodes (6350 examples) in 2.602s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win9, last_win8, draw3; win_rate=0.529
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win17, lose1, draw2
+[EVALUATION RESULT]:(first)  win9, lose0, draw1
+[EVALUATION RESULT]:(second) win8, lose1, draw1
+------ Finished Self-Play Iteration 37 in 28.830s ------
+
+------ Start Self-Play Iteration 38 ------
+[AlphaZeroParallel] Finished 20 episodes (5700 examples) in 3.027s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win7, last_win2, draw11; win_rate=0.778
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win20, lose0, draw0
+[EVALUATION RESULT]:(first)  win10, lose0, draw0
+[EVALUATION RESULT]:(second) win10, lose0, draw0
+------ Finished Self-Play Iteration 38 in 29.852s ------
+
+------ Start Self-Play Iteration 39 ------
+[AlphaZeroParallel] Finished 20 episodes (5740 examples) in 2.168s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win5, last_win8, draw7; win_rate=0.385
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 39 in 25.764s ------
+
+------ Start Self-Play Iteration 40 ------
+[AlphaZeroParallel] Finished 20 episodes (6000 examples) in 2.854s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win7, last_win9, draw4; win_rate=0.438
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 40 in 25.143s ------
+
+------ Start Self-Play Iteration 41 ------
+[AlphaZeroParallel] Finished 20 episodes (5390 examples) in 2.224s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win5, last_win9, draw6; win_rate=0.357
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 41 in 24.374s ------
+
+------ Start Self-Play Iteration 42 ------
+[AlphaZeroParallel] Finished 20 episodes (6150 examples) in 3.940s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win8, last_win9, draw3; win_rate=0.471
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 42 in 26.549s ------
+
+------ Start Self-Play Iteration 43 ------
+[AlphaZeroParallel] Finished 20 episodes (5520 examples) in 2.303s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win11, last_win4, draw5; win_rate=0.733
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win19, lose0, draw1
+[EVALUATION RESULT]:(first)  win10, lose0, draw0
+[EVALUATION RESULT]:(second) win9, lose0, draw1
+------ Finished Self-Play Iteration 43 in 28.235s ------
+
+------ Start Self-Play Iteration 44 ------
+[AlphaZeroParallel] Finished 20 episodes (5070 examples) in 1.858s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win5, last_win8, draw7; win_rate=0.385
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 44 in 24.400s ------
+
+------ Start Self-Play Iteration 45 ------
+[AlphaZeroParallel] Finished 20 episodes (5330 examples) in 2.265s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win9, draw1; win_rate=0.526
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win17, lose2, draw1
+[EVALUATION RESULT]:(first)  win9, lose1, draw0
+[EVALUATION RESULT]:(second) win8, lose1, draw1
+------ Finished Self-Play Iteration 45 in 26.744s ------
+
+------ Start Self-Play Iteration 46 ------
+[AlphaZeroParallel] Finished 20 episodes (5550 examples) in 2.462s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win13, last_win6, draw1; win_rate=0.684
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win17, lose1, draw2
+[EVALUATION RESULT]:(first)  win8, lose1, draw1
+[EVALUATION RESULT]:(second) win9, lose0, draw1
+------ Finished Self-Play Iteration 46 in 27.176s ------
+
+------ Start Self-Play Iteration 47 ------
+[AlphaZeroParallel] Finished 20 episodes (5450 examples) in 2.027s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win6, draw4; win_rate=0.625
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win19, lose0, draw1
+[EVALUATION RESULT]:(first)  win10, lose0, draw0
+[EVALUATION RESULT]:(second) win9, lose0, draw1
+------ Finished Self-Play Iteration 47 in 27.092s ------
+
+------ Start Self-Play Iteration 48 ------
+[AlphaZeroParallel] Finished 20 episodes (5090 examples) in 2.155s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win4, last_win11, draw5; win_rate=0.267
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 48 in 24.452s ------
+
+------ Start Self-Play Iteration 49 ------
+[AlphaZeroParallel] Finished 20 episodes (5310 examples) in 2.821s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win8, last_win10, draw2; win_rate=0.444
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 49 in 24.948s ------
+
+------ Start Self-Play Iteration 50 ------
+[AlphaZeroParallel] Finished 20 episodes (4950 examples) in 1.883s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win4, last_win13, draw3; win_rate=0.235
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 50 in 24.237s ------
+
+------ Start Self-Play Iteration 51 ------
+[AlphaZeroParallel] Finished 20 episodes (5580 examples) in 2.619s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win6, last_win3, draw11; win_rate=0.667
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win17, lose1, draw2
+[EVALUATION RESULT]:(first)  win8, lose1, draw1
+[EVALUATION RESULT]:(second) win9, lose0, draw1
+------ Finished Self-Play Iteration 51 in 28.354s ------
+
+------ Start Self-Play Iteration 52 ------
+[AlphaZeroParallel] Finished 20 episodes (5140 examples) in 2.585s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win6, last_win6, draw8; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 52 in 24.742s ------
+
+------ Start Self-Play Iteration 53 ------
+[AlphaZeroParallel] Finished 20 episodes (5370 examples) in 2.521s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win6, draw4; win_rate=0.625
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win16, lose2, draw2
+[EVALUATION RESULT]:(first)  win7, lose1, draw2
+[EVALUATION RESULT]:(second) win9, lose1, draw0
+------ Finished Self-Play Iteration 53 in 28.330s ------
+
+------ Start Self-Play Iteration 54 ------
+[AlphaZeroParallel] Finished 20 episodes (4850 examples) in 2.193s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 54 in 24.516s ------
+
+------ Start Self-Play Iteration 55 ------
+[AlphaZeroParallel] Finished 20 episodes (5200 examples) in 2.257s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win4, last_win8, draw8; win_rate=0.333
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 55 in 24.245s ------
+
+------ Start Self-Play Iteration 56 ------
+[AlphaZeroParallel] Finished 20 episodes (4800 examples) in 2.052s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win9, last_win11, draw0; win_rate=0.450
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 56 in 24.083s ------
+
+------ Start Self-Play Iteration 57 ------
+[AlphaZeroParallel] Finished 20 episodes (5280 examples) in 2.342s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win11, last_win9, draw0; win_rate=0.550
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win17, lose1, draw2
+[EVALUATION RESULT]:(first)  win8, lose0, draw2
+[EVALUATION RESULT]:(second) win9, lose1, draw0
+------ Finished Self-Play Iteration 57 in 27.202s ------
+
+------ Start Self-Play Iteration 58 ------
+[AlphaZeroParallel] Finished 20 episodes (4650 examples) in 2.145s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 58 in 24.461s ------
+
+------ Start Self-Play Iteration 59 ------
+[AlphaZeroParallel] Finished 20 episodes (4660 examples) in 1.930s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 59 in 24.222s ------
+
+------ Start Self-Play Iteration 60 ------
+[AlphaZeroParallel] Finished 20 episodes (4700 examples) in 1.794s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 60 in 23.906s ------
+
+------ Start Self-Play Iteration 61 ------
+[AlphaZeroParallel] Finished 20 episodes (4530 examples) in 1.743s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win4, last_win14, draw2; win_rate=0.222
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 61 in 24.361s ------
+
+------ Start Self-Play Iteration 62 ------
+[AlphaZeroParallel] Finished 20 episodes (4560 examples) in 1.752s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win13, last_win7, draw0; win_rate=0.650
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win17, lose2, draw1
+[EVALUATION RESULT]:(first)  win9, lose0, draw1
+[EVALUATION RESULT]:(second) win8, lose2, draw0
+------ Finished Self-Play Iteration 62 in 26.982s ------
+
+------ Start Self-Play Iteration 63 ------
+[AlphaZeroParallel] Finished 20 episodes (4450 examples) in 1.851s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win14, last_win2, draw4; win_rate=0.875
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win18, lose2, draw0
+[EVALUATION RESULT]:(first)  win9, lose1, draw0
+[EVALUATION RESULT]:(second) win9, lose1, draw0
+------ Finished Self-Play Iteration 63 in 27.459s ------
+
+------ Start Self-Play Iteration 64 ------
+[AlphaZeroParallel] Finished 20 episodes (4720 examples) in 1.977s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win19, last_win1, draw0; win_rate=0.950
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win19, lose0, draw1
+[EVALUATION RESULT]:(first)  win10, lose0, draw0
+[EVALUATION RESULT]:(second) win9, lose0, draw1
+------ Finished Self-Play Iteration 64 in 26.712s ------
+
+------ Start Self-Play Iteration 65 ------
+[AlphaZeroParallel] Finished 20 episodes (4700 examples) in 1.843s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 65 in 24.047s ------
+
+------ Start Self-Play Iteration 66 ------
+[AlphaZeroParallel] Finished 20 episodes (4880 examples) in 1.855s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win11, last_win9, draw0; win_rate=0.550
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win17, lose2, draw1
+[EVALUATION RESULT]:(first)  win7, lose2, draw1
+[EVALUATION RESULT]:(second) win10, lose0, draw0
+------ Finished Self-Play Iteration 66 in 26.557s ------
+
+------ Start Self-Play Iteration 67 ------
+[AlphaZeroParallel] Finished 20 episodes (5190 examples) in 2.318s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win8, last_win10, draw2; win_rate=0.444
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 67 in 24.447s ------
+
+------ Start Self-Play Iteration 68 ------
+[AlphaZeroParallel] Finished 20 episodes (4600 examples) in 1.900s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win7, draw3; win_rate=0.588
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win18, lose2, draw0
+[EVALUATION RESULT]:(first)  win9, lose1, draw0
+[EVALUATION RESULT]:(second) win9, lose1, draw0
+------ Finished Self-Play Iteration 68 in 26.327s ------
+
+------ Start Self-Play Iteration 69 ------
+[AlphaZeroParallel] Finished 20 episodes (4390 examples) in 1.882s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 69 in 24.385s ------
+
+------ Start Self-Play Iteration 70 ------
+[AlphaZeroParallel] Finished 20 episodes (4330 examples) in 1.958s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 70 in 26.048s ------
+
+------ Start Self-Play Iteration 71 ------
+[AlphaZeroParallel] Finished 20 episodes (4360 examples) in 2.024s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 71 in 24.171s ------
+
+------ Start Self-Play Iteration 72 ------
+[AlphaZeroParallel] Finished 20 episodes (4850 examples) in 2.275s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 72 in 24.344s ------
+
+------ Start Self-Play Iteration 73 ------
+[AlphaZeroParallel] Finished 20 episodes (4770 examples) in 1.819s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 73 in 23.884s ------
+
+------ Start Self-Play Iteration 74 ------
+[AlphaZeroParallel] Finished 20 episodes (4610 examples) in 1.714s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win0, last_win20, draw0; win_rate=0.000
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 74 in 23.802s ------
+
+------ Start Self-Play Iteration 75 ------
+[AlphaZeroParallel] Finished 20 episodes (4660 examples) in 1.835s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 75 in 23.764s ------
+
+------ Start Self-Play Iteration 76 ------
+[AlphaZeroParallel] Finished 20 episodes (4340 examples) in 1.765s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 76 in 23.890s ------
+
+------ Start Self-Play Iteration 77 ------
+[AlphaZeroParallel] Finished 20 episodes (4210 examples) in 1.754s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 77 in 24.145s ------
+
+------ Start Self-Play Iteration 78 ------
+[AlphaZeroParallel] Finished 20 episodes (4200 examples) in 1.622s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win9, draw1; win_rate=0.526
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win19, lose1, draw0
+[EVALUATION RESULT]:(first)  win9, lose1, draw0
+[EVALUATION RESULT]:(second) win10, lose0, draw0
+------ Finished Self-Play Iteration 78 in 26.113s ------
+
+------ Start Self-Play Iteration 79 ------
+[AlphaZeroParallel] Finished 20 episodes (4380 examples) in 1.601s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win20, last_win0, draw0; win_rate=1.000
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win15, lose1, draw4
+[EVALUATION RESULT]:(first)  win7, lose1, draw2
+[EVALUATION RESULT]:(second) win8, lose0, draw2
+------ Finished Self-Play Iteration 79 in 26.950s ------
+
+------ Start Self-Play Iteration 80 ------
+[AlphaZeroParallel] Finished 20 episodes (4640 examples) in 1.886s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win1, last_win19, draw0; win_rate=0.050
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 80 in 24.146s ------
+
+------ Start Self-Play Iteration 81 ------
+[AlphaZeroParallel] Finished 20 episodes (4480 examples) in 1.828s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win0, last_win20, draw0; win_rate=0.000
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 81 in 23.605s ------
+
+------ Start Self-Play Iteration 82 ------
+[AlphaZeroParallel] Finished 20 episodes (4320 examples) in 1.867s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win0, last_win20, draw0; win_rate=0.000
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 82 in 24.421s ------
+
+------ Start Self-Play Iteration 83 ------
+[AlphaZeroParallel] Finished 20 episodes (4250 examples) in 1.757s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win7, last_win12, draw1; win_rate=0.368
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 83 in 24.002s ------
+
+------ Start Self-Play Iteration 84 ------
+[AlphaZeroParallel] Finished 20 episodes (4090 examples) in 1.547s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 84 in 23.571s ------
+
+------ Start Self-Play Iteration 85 ------
+[AlphaZeroParallel] Finished 20 episodes (4420 examples) in 1.931s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win0, last_win20, draw0; win_rate=0.000
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 85 in 24.167s ------
+
+------ Start Self-Play Iteration 86 ------
+[AlphaZeroParallel] Finished 20 episodes (4240 examples) in 1.665s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win0, last_win20, draw0; win_rate=0.000
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 86 in 23.688s ------
+
+------ Start Self-Play Iteration 87 ------
+[AlphaZeroParallel] Finished 20 episodes (4380 examples) in 1.818s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win7, last_win3, draw10; win_rate=0.700
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win18, lose1, draw1
+[EVALUATION RESULT]:(first)  win8, lose1, draw1
+[EVALUATION RESULT]:(second) win10, lose0, draw0
+------ Finished Self-Play Iteration 87 in 26.511s ------
+
+------ Start Self-Play Iteration 88 ------
+[AlphaZeroParallel] Finished 20 episodes (4260 examples) in 1.684s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 88 in 23.982s ------
+
+------ Start Self-Play Iteration 89 ------
+[AlphaZeroParallel] Finished 20 episodes (4140 examples) in 1.698s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win19, last_win1, draw0; win_rate=0.950
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win15, lose3, draw2
+[EVALUATION RESULT]:(first)  win8, lose2, draw0
+[EVALUATION RESULT]:(second) win7, lose1, draw2
+------ Finished Self-Play Iteration 89 in 27.149s ------
+
+------ Start Self-Play Iteration 90 ------
+[AlphaZeroParallel] Finished 20 episodes (4020 examples) in 1.634s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 90 in 24.259s ------
+
+------ Start Self-Play Iteration 91 ------
+[AlphaZeroParallel] Finished 20 episodes (4510 examples) in 1.684s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win0, last_win11, draw9; win_rate=0.000
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 91 in 24.018s ------
+
+------ Start Self-Play Iteration 92 ------
+[AlphaZeroParallel] Finished 20 episodes (4710 examples) in 1.967s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 92 in 24.166s ------
+
+------ Start Self-Play Iteration 93 ------
+[AlphaZeroParallel] Finished 20 episodes (4530 examples) in 1.888s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 93 in 24.234s ------
+
+------ Start Self-Play Iteration 94 ------
+[AlphaZeroParallel] Finished 20 episodes (4350 examples) in 1.714s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win4, last_win10, draw6; win_rate=0.286
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 94 in 24.141s ------
+
+------ Start Self-Play Iteration 95 ------
+[AlphaZeroParallel] Finished 20 episodes (4290 examples) in 1.638s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win13, last_win7, draw0; win_rate=0.650
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win16, lose2, draw2
+[EVALUATION RESULT]:(first)  win9, lose0, draw1
+[EVALUATION RESULT]:(second) win7, lose2, draw1
+------ Finished Self-Play Iteration 95 in 27.085s ------
+
+------ Start Self-Play Iteration 96 ------
+[AlphaZeroParallel] Finished 20 episodes (4230 examples) in 1.993s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win8, last_win12, draw0; win_rate=0.400
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 96 in 24.567s ------
+
+------ Start Self-Play Iteration 97 ------
+[AlphaZeroParallel] Finished 20 episodes (4790 examples) in 2.069s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win1, last_win10, draw9; win_rate=0.091
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 97 in 24.682s ------
+
+------ Start Self-Play Iteration 98 ------
+[AlphaZeroParallel] Finished 20 episodes (4170 examples) in 1.735s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 98 in 24.224s ------
+
+------ Start Self-Play Iteration 99 ------
+[AlphaZeroParallel] Finished 20 episodes (4410 examples) in 2.197s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win3, last_win17, draw0; win_rate=0.150
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 99 in 24.624s ------
+
+------ Start Self-Play Iteration 100 ------
+[AlphaZeroParallel] Finished 20 episodes (4190 examples) in 1.791s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win2, last_win18, draw0; win_rate=0.100
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 100 in 24.334s ------
+
+------ Start Self-Play Iteration 101 ------
+[AlphaZeroParallel] Finished 20 episodes (4600 examples) in 1.928s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 101 in 24.769s ------
+
+------ Start Self-Play Iteration 102 ------
+[AlphaZeroParallel] Finished 20 episodes (4340 examples) in 1.881s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win3, last_win15, draw2; win_rate=0.167
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 102 in 24.430s ------
+
+------ Start Self-Play Iteration 103 ------
+[AlphaZeroParallel] Finished 20 episodes (4090 examples) in 1.563s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 103 in 24.168s ------
+
+------ Start Self-Play Iteration 104 ------
+[AlphaZeroParallel] Finished 20 episodes (4200 examples) in 1.723s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win7, last_win13, draw0; win_rate=0.350
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 104 in 24.448s ------
+
+------ Start Self-Play Iteration 105 ------
+[AlphaZeroParallel] Finished 20 episodes (4430 examples) in 1.699s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win2, last_win18, draw0; win_rate=0.100
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 105 in 24.286s ------
+
+------ Start Self-Play Iteration 106 ------
+[AlphaZeroParallel] Finished 20 episodes (4350 examples) in 1.751s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 106 in 24.288s ------
+
+------ Start Self-Play Iteration 107 ------
+[AlphaZeroParallel] Finished 20 episodes (4210 examples) in 1.621s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win16, last_win4, draw0; win_rate=0.800
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win15, lose2, draw3
+[EVALUATION RESULT]:(first)  win5, lose2, draw3
+[EVALUATION RESULT]:(second) win10, lose0, draw0
+------ Finished Self-Play Iteration 107 in 27.070s ------
+
+------ Start Self-Play Iteration 108 ------
+[AlphaZeroParallel] Finished 20 episodes (4290 examples) in 1.779s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 108 in 24.094s ------
+
+------ Start Self-Play Iteration 109 ------
+[AlphaZeroParallel] Finished 20 episodes (4060 examples) in 1.538s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win0, last_win20, draw0; win_rate=0.000
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 109 in 24.076s ------
+
+------ Start Self-Play Iteration 110 ------
+[AlphaZeroParallel] Finished 20 episodes (4200 examples) in 1.676s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 110 in 23.903s ------
+
+------ Start Self-Play Iteration 111 ------
+[AlphaZeroParallel] Finished 20 episodes (4240 examples) in 1.727s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win6, last_win14, draw0; win_rate=0.300
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 111 in 24.068s ------
+
+------ Start Self-Play Iteration 112 ------
+[AlphaZeroParallel] Finished 20 episodes (4680 examples) in 2.108s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 112 in 24.592s ------
+
+------ Start Self-Play Iteration 113 ------
+[AlphaZeroParallel] Finished 20 episodes (3900 examples) in 1.499s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 113 in 23.917s ------
+
+------ Start Self-Play Iteration 114 ------
+[AlphaZeroParallel] Finished 20 episodes (4280 examples) in 1.758s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 114 in 24.117s ------
+
+------ Start Self-Play Iteration 115 ------
+[AlphaZeroParallel] Finished 20 episodes (4390 examples) in 1.901s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 115 in 24.197s ------
+
+------ Start Self-Play Iteration 116 ------
+[AlphaZeroParallel] Finished 20 episodes (4270 examples) in 1.775s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 116 in 24.236s ------
+
+------ Start Self-Play Iteration 117 ------
+[AlphaZeroParallel] Finished 20 episodes (4380 examples) in 1.876s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 117 in 24.302s ------
+
+------ Start Self-Play Iteration 118 ------
+[AlphaZeroParallel] Finished 20 episodes (4240 examples) in 1.604s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 118 in 23.834s ------
+
+------ Start Self-Play Iteration 119 ------
+[AlphaZeroParallel] Finished 20 episodes (4460 examples) in 1.815s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 119 in 24.222s ------
+
+------ Start Self-Play Iteration 120 ------
+[AlphaZeroParallel] Finished 20 episodes (4170 examples) in 1.657s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 120 in 24.152s ------
+
+------ Start Self-Play Iteration 121 ------
+[AlphaZeroParallel] Finished 20 episodes (4270 examples) in 1.773s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 121 in 24.086s ------
+
+------ Start Self-Play Iteration 122 ------
+[AlphaZeroParallel] Finished 20 episodes (4250 examples) in 1.684s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 122 in 24.186s ------
+
+------ Start Self-Play Iteration 123 ------
+[AlphaZeroParallel] Finished 20 episodes (4050 examples) in 1.642s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win2, last_win18, draw0; win_rate=0.100
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 123 in 24.262s ------
+
+------ Start Self-Play Iteration 124 ------
+[AlphaZeroParallel] Finished 20 episodes (4390 examples) in 1.732s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 124 in 24.185s ------
+
+------ Start Self-Play Iteration 125 ------
+[AlphaZeroParallel] Finished 20 episodes (4350 examples) in 1.847s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 125 in 24.322s ------
+
+------ Start Self-Play Iteration 126 ------
+[AlphaZeroParallel] Finished 20 episodes (4310 examples) in 1.726s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 126 in 24.139s ------
+
+------ Start Self-Play Iteration 127 ------
+[AlphaZeroParallel] Finished 20 episodes (4120 examples) in 1.630s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 127 in 24.057s ------
+
+------ Start Self-Play Iteration 128 ------
+[AlphaZeroParallel] Finished 20 episodes (4010 examples) in 1.654s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 128 in 24.113s ------
+
+------ Start Self-Play Iteration 129 ------
+[AlphaZeroParallel] Finished 20 episodes (4270 examples) in 1.793s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 129 in 24.181s ------
+
+------ Start Self-Play Iteration 130 ------
+[AlphaZeroParallel] Finished 20 episodes (4370 examples) in 1.811s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 130 in 24.191s ------
+
+------ Start Self-Play Iteration 131 ------
+[AlphaZeroParallel] Finished 20 episodes (4220 examples) in 1.769s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 131 in 24.315s ------
+
+------ Start Self-Play Iteration 132 ------
+[AlphaZeroParallel] Finished 20 episodes (3960 examples) in 1.557s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 132 in 23.922s ------
+
+------ Start Self-Play Iteration 133 ------
+[AlphaZeroParallel] Finished 20 episodes (4260 examples) in 1.914s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win0, draw10; win_rate=1.000
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win6, lose10, draw4
+[EVALUATION RESULT]:(first)  win3, lose6, draw1
+[EVALUATION RESULT]:(second) win3, lose4, draw3
+------ Finished Self-Play Iteration 133 in 27.023s ------
+
+------ Start Self-Play Iteration 134 ------
+[AlphaZeroParallel] Finished 20 episodes (3960 examples) in 1.661s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win2, last_win8, draw10; win_rate=0.200
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 134 in 24.159s ------
+
+------ Start Self-Play Iteration 135 ------
+[AlphaZeroParallel] Finished 20 episodes (4330 examples) in 1.923s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win1, last_win10, draw9; win_rate=0.091
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 135 in 24.254s ------
+
+------ Start Self-Play Iteration 136 ------
+[AlphaZeroParallel] Finished 20 episodes (4430 examples) in 1.818s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win0, last_win10, draw10; win_rate=0.000
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 136 in 24.412s ------
+
+------ Start Self-Play Iteration 137 ------
+[AlphaZeroParallel] Finished 20 episodes (4370 examples) in 1.694s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win7, draw3; win_rate=0.588
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win14, lose2, draw4
+[EVALUATION RESULT]:(first)  win9, lose0, draw1
+[EVALUATION RESULT]:(second) win5, lose2, draw3
+------ Finished Self-Play Iteration 137 in 26.873s ------
+
+------ Start Self-Play Iteration 138 ------
+[AlphaZeroParallel] Finished 20 episodes (4390 examples) in 1.740s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 138 in 26.345s ------
+
+------ Start Self-Play Iteration 139 ------
+[AlphaZeroParallel] Finished 20 episodes (4550 examples) in 2.072s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win20, last_win0, draw0; win_rate=1.000
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win12, lose5, draw3
+[EVALUATION RESULT]:(first)  win4, lose4, draw2
+[EVALUATION RESULT]:(second) win8, lose1, draw1
+------ Finished Self-Play Iteration 139 in 27.879s ------
+
+------ Start Self-Play Iteration 140 ------
+[AlphaZeroParallel] Finished 20 episodes (4260 examples) in 1.691s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win1, last_win19, draw0; win_rate=0.050
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 140 in 24.381s ------
+
+------ Start Self-Play Iteration 141 ------
+[AlphaZeroParallel] Finished 20 episodes (4350 examples) in 1.684s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 141 in 24.617s ------
+
+------ Start Self-Play Iteration 142 ------
+[AlphaZeroParallel] Finished 20 episodes (4270 examples) in 1.666s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win14, last_win6, draw0; win_rate=0.700
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win9, lose7, draw4
+[EVALUATION RESULT]:(first)  win4, lose4, draw2
+[EVALUATION RESULT]:(second) win5, lose3, draw2
+------ Finished Self-Play Iteration 142 in 27.645s ------
+
+------ Start Self-Play Iteration 143 ------
+[AlphaZeroParallel] Finished 20 episodes (4280 examples) in 1.912s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win6, last_win14, draw0; win_rate=0.300
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 143 in 24.677s ------
+
+------ Start Self-Play Iteration 144 ------
+[AlphaZeroParallel] Finished 20 episodes (4370 examples) in 1.919s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win4, last_win16, draw0; win_rate=0.200
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 144 in 24.552s ------
+
+------ Start Self-Play Iteration 145 ------
+[AlphaZeroParallel] Finished 20 episodes (4420 examples) in 1.751s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 145 in 24.826s ------
+
+------ Start Self-Play Iteration 146 ------
+[AlphaZeroParallel] Finished 20 episodes (4520 examples) in 1.931s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 146 in 25.073s ------
+
+------ Start Self-Play Iteration 147 ------
+[AlphaZeroParallel] Finished 20 episodes (4350 examples) in 1.881s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win19, last_win1, draw0; win_rate=0.950
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win9, lose6, draw5
+[EVALUATION RESULT]:(first)  win5, lose1, draw4
+[EVALUATION RESULT]:(second) win4, lose5, draw1
+------ Finished Self-Play Iteration 147 in 27.343s ------
+
+------ Start Self-Play Iteration 148 ------
+[AlphaZeroParallel] Finished 20 episodes (4610 examples) in 2.017s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win20, last_win0, draw0; win_rate=1.000
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win10, lose6, draw4
+[EVALUATION RESULT]:(first)  win6, lose1, draw3
+[EVALUATION RESULT]:(second) win4, lose5, draw1
+------ Finished Self-Play Iteration 148 in 27.300s ------
+
+------ Start Self-Play Iteration 149 ------
+[AlphaZeroParallel] Finished 20 episodes (4200 examples) in 1.686s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win19, last_win1, draw0; win_rate=0.950
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win7, lose9, draw4
+[EVALUATION RESULT]:(first)  win3, lose6, draw1
+[EVALUATION RESULT]:(second) win4, lose3, draw3
+------ Finished Self-Play Iteration 149 in 27.054s ------
+
+------ Start Self-Play Iteration 150 ------
+[AlphaZeroParallel] Finished 20 episodes (4340 examples) in 1.841s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 150 in 24.888s ------
+
+------ Start Self-Play Iteration 151 ------
+[AlphaZeroParallel] Finished 20 episodes (4370 examples) in 1.831s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win0, last_win20, draw0; win_rate=0.000
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 151 in 24.474s ------
+
+------ Start Self-Play Iteration 152 ------
+[AlphaZeroParallel] Finished 20 episodes (4160 examples) in 1.840s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win8, draw2; win_rate=0.556
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win9, lose9, draw2
+[EVALUATION RESULT]:(first)  win4, lose6, draw0
+[EVALUATION RESULT]:(second) win5, lose3, draw2
+------ Finished Self-Play Iteration 152 in 28.093s ------
+
+------ Start Self-Play Iteration 153 ------
+[AlphaZeroParallel] Finished 20 episodes (4420 examples) in 1.883s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win6, last_win14, draw0; win_rate=0.300
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 153 in 24.688s ------
+
+------ Start Self-Play Iteration 154 ------
+[AlphaZeroParallel] Finished 20 episodes (4330 examples) in 1.851s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win20, last_win0, draw0; win_rate=1.000
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win13, lose7, draw0
+[EVALUATION RESULT]:(first)  win6, lose4, draw0
+[EVALUATION RESULT]:(second) win7, lose3, draw0
+------ Finished Self-Play Iteration 154 in 26.967s ------
+
+------ Start Self-Play Iteration 155 ------
+[AlphaZeroParallel] Finished 20 episodes (4450 examples) in 1.804s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win14, last_win6, draw0; win_rate=0.700
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win12, lose7, draw1
+[EVALUATION RESULT]:(first)  win6, lose4, draw0
+[EVALUATION RESULT]:(second) win6, lose3, draw1
+------ Finished Self-Play Iteration 155 in 26.566s ------
+
+------ Start Self-Play Iteration 156 ------
+[AlphaZeroParallel] Finished 20 episodes (4300 examples) in 1.860s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win18, last_win2, draw0; win_rate=0.900
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win15, lose3, draw2
+[EVALUATION RESULT]:(first)  win9, lose1, draw0
+[EVALUATION RESULT]:(second) win6, lose2, draw2
+------ Finished Self-Play Iteration 156 in 27.118s ------
+
+------ Start Self-Play Iteration 157 ------
+[AlphaZeroParallel] Finished 20 episodes (4310 examples) in 1.805s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 157 in 24.192s ------
+
+------ Start Self-Play Iteration 158 ------
+[AlphaZeroParallel] Finished 20 episodes (3950 examples) in 1.685s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 158 in 24.133s ------
+
+------ Start Self-Play Iteration 159 ------
+[AlphaZeroParallel] Finished 20 episodes (4260 examples) in 1.849s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win19, last_win1, draw0; win_rate=0.950
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win14, lose4, draw2
+[EVALUATION RESULT]:(first)  win7, lose3, draw0
+[EVALUATION RESULT]:(second) win7, lose1, draw2
+------ Finished Self-Play Iteration 159 in 27.335s ------
+
+------ Start Self-Play Iteration 160 ------
+[AlphaZeroParallel] Finished 20 episodes (4160 examples) in 1.849s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win6, last_win14, draw0; win_rate=0.300
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 160 in 24.396s ------
+
+------ Start Self-Play Iteration 161 ------
+[AlphaZeroParallel] Finished 20 episodes (4330 examples) in 1.714s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 161 in 24.089s ------
+
+------ Start Self-Play Iteration 162 ------
+[AlphaZeroParallel] Finished 20 episodes (4180 examples) in 1.646s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 162 in 24.223s ------
+
+------ Start Self-Play Iteration 163 ------
+[AlphaZeroParallel] Finished 20 episodes (4230 examples) in 1.808s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 163 in 24.282s ------
+
+------ Start Self-Play Iteration 164 ------
+[AlphaZeroParallel] Finished 20 episodes (4380 examples) in 2.004s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win4, last_win16, draw0; win_rate=0.200
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 164 in 24.535s ------
+
+------ Start Self-Play Iteration 165 ------
+[AlphaZeroParallel] Finished 20 episodes (4480 examples) in 1.830s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win19, last_win1, draw0; win_rate=0.950
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win8, lose10, draw2
+[EVALUATION RESULT]:(first)  win3, lose7, draw0
+[EVALUATION RESULT]:(second) win5, lose3, draw2
+------ Finished Self-Play Iteration 165 in 26.881s ------
+
+------ Start Self-Play Iteration 166 ------
+[AlphaZeroParallel] Finished 20 episodes (4240 examples) in 1.752s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win7, last_win13, draw0; win_rate=0.350
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 166 in 24.264s ------
+
+------ Start Self-Play Iteration 167 ------
+[AlphaZeroParallel] Finished 20 episodes (4480 examples) in 1.860s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win9, last_win11, draw0; win_rate=0.450
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 167 in 24.460s ------
+
+------ Start Self-Play Iteration 168 ------
+[AlphaZeroParallel] Finished 20 episodes (4250 examples) in 1.617s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win20, last_win0, draw0; win_rate=1.000
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win9, lose5, draw6
+[EVALUATION RESULT]:(first)  win5, lose2, draw3
+[EVALUATION RESULT]:(second) win4, lose3, draw3
+------ Finished Self-Play Iteration 168 in 26.918s ------
+
+------ Start Self-Play Iteration 169 ------
+[AlphaZeroParallel] Finished 20 episodes (4400 examples) in 1.825s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win1, last_win19, draw0; win_rate=0.050
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 169 in 24.479s ------
+
+------ Start Self-Play Iteration 170 ------
+[AlphaZeroParallel] Finished 20 episodes (4690 examples) in 1.943s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 170 in 24.777s ------
+
+------ Start Self-Play Iteration 171 ------
+[AlphaZeroParallel] Finished 20 episodes (4720 examples) in 1.873s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win0, last_win20, draw0; win_rate=0.000
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 171 in 24.419s ------
+
+------ Start Self-Play Iteration 172 ------
+[AlphaZeroParallel] Finished 20 episodes (4440 examples) in 1.693s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win3, last_win17, draw0; win_rate=0.150
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 172 in 24.371s ------
+
+------ Start Self-Play Iteration 173 ------
+[AlphaZeroParallel] Finished 20 episodes (4310 examples) in 1.686s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 173 in 24.339s ------
+
+------ Start Self-Play Iteration 174 ------
+[AlphaZeroParallel] Finished 20 episodes (4390 examples) in 2.262s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win0, last_win20, draw0; win_rate=0.000
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 174 in 24.690s ------
+
+------ Start Self-Play Iteration 175 ------
+[AlphaZeroParallel] Finished 20 episodes (4310 examples) in 1.701s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win4, last_win16, draw0; win_rate=0.200
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 175 in 24.425s ------
+
+------ Start Self-Play Iteration 176 ------
+[AlphaZeroParallel] Finished 20 episodes (4440 examples) in 1.877s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 176 in 24.592s ------
+
+------ Start Self-Play Iteration 177 ------
+[AlphaZeroParallel] Finished 20 episodes (4370 examples) in 1.636s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 177 in 24.376s ------
+
+------ Start Self-Play Iteration 178 ------
+[AlphaZeroParallel] Finished 20 episodes (4370 examples) in 1.737s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win0, last_win20, draw0; win_rate=0.000
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 178 in 24.525s ------
+
+------ Start Self-Play Iteration 179 ------
+[AlphaZeroParallel] Finished 20 episodes (4440 examples) in 1.966s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 179 in 24.877s ------
+
+------ Start Self-Play Iteration 180 ------
+[AlphaZeroParallel] Finished 20 episodes (4360 examples) in 1.715s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win14, last_win0, draw6; win_rate=1.000
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win16, lose2, draw2
+[EVALUATION RESULT]:(first)  win8, lose2, draw0
+[EVALUATION RESULT]:(second) win8, lose0, draw2
+------ Finished Self-Play Iteration 180 in 27.660s ------
+
+------ Start Self-Play Iteration 181 ------
+[AlphaZeroParallel] Finished 20 episodes (4460 examples) in 1.774s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win9, last_win11, draw0; win_rate=0.450
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 181 in 24.725s ------
+
+------ Start Self-Play Iteration 182 ------
+[AlphaZeroParallel] Finished 20 episodes (4510 examples) in 1.947s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win3, last_win17, draw0; win_rate=0.150
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 182 in 24.688s ------
+
+------ Start Self-Play Iteration 183 ------
+[AlphaZeroParallel] Finished 20 episodes (4310 examples) in 2.104s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win9, last_win7, draw4; win_rate=0.562
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win13, lose2, draw5
+[EVALUATION RESULT]:(first)  win7, lose1, draw2
+[EVALUATION RESULT]:(second) win6, lose1, draw3
+------ Finished Self-Play Iteration 183 in 27.586s ------
+
+------ Start Self-Play Iteration 184 ------
+[AlphaZeroParallel] Finished 20 episodes (4470 examples) in 1.818s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win4, draw6; win_rate=0.714
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win11, lose8, draw1
+[EVALUATION RESULT]:(first)  win6, lose3, draw1
+[EVALUATION RESULT]:(second) win5, lose5, draw0
+------ Finished Self-Play Iteration 184 in 27.955s ------
+
+------ Start Self-Play Iteration 185 ------
+[AlphaZeroParallel] Finished 20 episodes (4510 examples) in 1.794s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win17, last_win3, draw0; win_rate=0.850
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win13, lose5, draw2
+[EVALUATION RESULT]:(first)  win7, lose1, draw2
+[EVALUATION RESULT]:(second) win6, lose4, draw0
+------ Finished Self-Play Iteration 185 in 27.105s ------
+
+------ Start Self-Play Iteration 186 ------
+[AlphaZeroParallel] Finished 20 episodes (4730 examples) in 1.905s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win9, last_win11, draw0; win_rate=0.450
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 186 in 24.620s ------
+
+------ Start Self-Play Iteration 187 ------
+[AlphaZeroParallel] Finished 20 episodes (4350 examples) in 1.877s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win9, last_win10, draw1; win_rate=0.474
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 187 in 24.738s ------
+
+------ Start Self-Play Iteration 188 ------
+[AlphaZeroParallel] Finished 20 episodes (4470 examples) in 1.934s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win9, draw1; win_rate=0.526
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win11, lose6, draw3
+[EVALUATION RESULT]:(first)  win5, lose4, draw1
+[EVALUATION RESULT]:(second) win6, lose2, draw2
+------ Finished Self-Play Iteration 188 in 27.408s ------
+
+------ Start Self-Play Iteration 189 ------
+[AlphaZeroParallel] Finished 20 episodes (4180 examples) in 1.669s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win15, last_win4, draw1; win_rate=0.789
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win9, lose6, draw5
+[EVALUATION RESULT]:(first)  win4, lose2, draw4
+[EVALUATION RESULT]:(second) win5, lose4, draw1
+------ Finished Self-Play Iteration 189 in 27.236s ------
+
+------ Start Self-Play Iteration 190 ------
+[AlphaZeroParallel] Finished 20 episodes (4450 examples) in 1.808s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win3, last_win9, draw8; win_rate=0.250
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 190 in 24.884s ------
+
+------ Start Self-Play Iteration 191 ------
+[AlphaZeroParallel] Finished 20 episodes (4440 examples) in 1.909s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win6, last_win7, draw7; win_rate=0.462
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 191 in 24.775s ------
+
+------ Start Self-Play Iteration 192 ------
+[AlphaZeroParallel] Finished 20 episodes (4260 examples) in 1.736s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 192 in 24.079s ------
+
+------ Start Self-Play Iteration 193 ------
+[AlphaZeroParallel] Finished 20 episodes (4190 examples) in 1.713s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win20, last_win0, draw0; win_rate=1.000
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win13, lose2, draw5
+[EVALUATION RESULT]:(first)  win7, lose2, draw1
+[EVALUATION RESULT]:(second) win6, lose0, draw4
+------ Finished Self-Play Iteration 193 in 27.108s ------
+
+------ Start Self-Play Iteration 194 ------
+[AlphaZeroParallel] Finished 20 episodes (4420 examples) in 1.828s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 194 in 24.338s ------
+
+------ Start Self-Play Iteration 195 ------
+[AlphaZeroParallel] Finished 20 episodes (4360 examples) in 1.801s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win2, last_win10, draw8; win_rate=0.167
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 195 in 24.287s ------
+
+------ Start Self-Play Iteration 196 ------
+[AlphaZeroParallel] Finished 20 episodes (4510 examples) in 1.793s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win14, last_win5, draw1; win_rate=0.737
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win9, lose8, draw3
+[EVALUATION RESULT]:(first)  win2, lose6, draw2
+[EVALUATION RESULT]:(second) win7, lose2, draw1
+------ Finished Self-Play Iteration 196 in 27.214s ------
+
+------ Start Self-Play Iteration 197 ------
+[AlphaZeroParallel] Finished 20 episodes (4540 examples) in 1.750s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win5, draw5; win_rate=0.667
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win10, lose8, draw2
+[EVALUATION RESULT]:(first)  win4, lose6, draw0
+[EVALUATION RESULT]:(second) win6, lose2, draw2
+------ Finished Self-Play Iteration 197 in 27.487s ------
+
+------ Start Self-Play Iteration 198 ------
+[AlphaZeroParallel] Finished 20 episodes (4300 examples) in 1.872s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win8, last_win12, draw0; win_rate=0.400
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 198 in 24.489s ------
+
+------ Start Self-Play Iteration 199 ------
+[AlphaZeroParallel] Finished 20 episodes (4340 examples) in 1.722s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win9, draw1; win_rate=0.526
+[ACCEPT NEW MODEL]
+[AlphaZeroParallel] Start evaluating with baseline for 20 round
+[EVALUATION RESULT]: win12, lose5, draw3
+[EVALUATION RESULT]:(first)  win6, lose2, draw2
+[EVALUATION RESULT]:(second) win6, lose3, draw1
+------ Finished Self-Play Iteration 199 in 27.487s ------
+
+------ Start Self-Play Iteration 200 ------
+[AlphaZeroParallel] Finished 20 episodes (4530 examples) in 1.874s, Win: 0, Draw: 0, Lose: 0
+[TRAIN DATA SIZE]: 160000
+[AlphaZeroParallel] Start evaluating with last best model for 20 round
+[EVALUATION RESULT]: currrent_win10, last_win10, draw0; win_rate=0.500
+[REJECT NEW MODEL]
+------ Finished Self-Play Iteration 200 in 24.080s ------
+
+[round_robin] All done.

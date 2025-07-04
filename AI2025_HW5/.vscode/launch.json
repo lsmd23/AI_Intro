@@ -1,0 +1,99 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Train CVAE",
+            "type": "python",
+            "request": "launch",
+            "module": "unified_model.train", // 使用 -m 参数运行模块
+            "console": "integratedTerminal", // 使用集成终端
+            "cwd": "${workspaceFolder}", // 设置工作目录为工作区根目录
+            "args": [
+                "--model",
+                "vae",
+                "--batch_size",
+                "128",
+                "--n_epochs",
+                "50",
+                "--output_dir",
+                "out/vae", // 输出目录的名称
+                "--latent_size",
+                "150",
+                "--hidden_size",
+                "256",
+                "--beta",
+                "0.95"
+            ]
+        },
+        {
+            "name": "Python: Train Diffusion",
+            "type": "python",
+            "request": "launch",
+            "module": "unified_model.train", // 使用 -m 参数运行模块
+            "console": "integratedTerminal", // 使用集成终端
+            "cwd": "${workspaceFolder}", // 设置工作目录为工作区根目录
+            "args": [
+                "--model",
+                "diffusion",
+                "--batch_size",
+                "512",
+                "--n_epochs",
+                "100",
+                "--output_dir",
+                "out/diffusion_1", // 输出目录的名称
+                "--sampler",
+                "ddpm", // 采样器类型
+                "--n_steps",
+                "1000", // 采样步数
+            ]
+        },
+        {
+            "name": "Generate CVAE Samples",
+            "type": "python",
+            "request": "launch",
+            "module": "unified_model.inference",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "args": [
+                "--model",
+                "vae",
+                "--model_path",
+                "out/vae/vae/vae_best.pth", // 读取模型参数的路径
+                "--n_samples",
+                "100",
+                "--output_dir",
+                "out/samples" // 输出样本的目录
+            ]
+        },
+        {
+            "name": "Generate CVAE Samples by Class",
+            "type": "python",
+            "request": "launch",
+            "module": "unified_model.inference",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "args": [
+                "--model",
+                "vae",
+                "--model_path",
+                "out/vae/vae/vae_best.pth", // 读取模型参数的路径
+                "--save_by_class",
+                "--n_samples_per_class",
+                "100",
+                "--output_dir",
+                "out/samples" // 输出样本的目录
+            ]
+        },
+        {
+            "name": "Evaluate CVAE FID",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/cal_fid.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "args": [
+                "--vae"
+            ]
+        }
+    ]
+}
