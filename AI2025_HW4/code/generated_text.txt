@@ -1,0 +1,116 @@
+top k:
+start = "There"  # 生成文本的起始提示，可以是字符串或文件路径 (如 "FILE:prompt.txt")
+num_samples = 5  # 要生成的样本数量
+max_new_tokens = 50  # 每个样本生成的最大新 token 数量
+temperature = 0.8  # 控制生成的随机性，1.0 表示无变化，<1.0 表示更确定，>1.0 表示更随机
+top_k = 200  # 仅保留概率最高的 top_k 个 token，其余的概率设为 0
+
+
+temp = 0.8
+
+Overriding: out_dir = out-wikitext
+number of parameters: 50.98M
+There familiar song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song song
+---------------
+There certainly excited excited talking talking funny funny funny funny funny funny funny funny funny funny funny funny funny funny fun fun fun fun fun fun fun fun fun fun fun fun fun fun fun fun look look look look look look look look look look look look look look look
+---------------
+There sing Something What What What What What What What What What wrote wrote wrote songs things things things things things things things things things things things things things things things things alone alone alone alone alone alone alone alone alone alone alone alone alone alone alone alone alone alone alone
+---------------
+There certainly certainly wrote wrote wrote how how how how how how how how how how how how how how how how how how how how how how how how how how how how how how how how how how how things suggests suggests how how how how how how how
+---------------
+There somehow certainly sounded excited excited excited songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs songs performed performed performed performed performed performed performed performed performed performed performed performed
+---------------
+
+
+
+
+temp = 1.2
+
+Overriding: out_dir = out-wikitext
+number of parameters: 50.98M
+There familiar song song song song song song song song song Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Artist Noel Noel Todd Kelly directed away away away away responded away away away vocals careers away away away away away away away away away
+---------------
+There certainly excited myself songs songs songs songs songs saying saying saying saying saying saying saying saying say your your annual final final final final final final final final final final final final final final final . next every brief brief brief brief brief brief brief brief brief brief brief very
+---------------
+There Spears Spears Spears bullpen remake remake remake Records appearance reminiscent reminiscent reminiscent reminiscent focus focus there there there there there there there there there there there there there there there there there there there there there there there there there there there there there there there there there there there
+---------------
+There certainly Nothing wrote thing thing thing thing such such saying saying saying saying saying things things things ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...
+---------------
+There read read reality album album album album If [ [ [ [ [ [ [ [ [ [ [ [ [ [ [ [ [ [ [ [ [ became by by by by by by by by by by by by by by by by by by by by
+---------------
+
+
+
+
+temp = 2.0
+
+
+Overriding: out_dir = out-wikitext
+number of parameters: 50.98M
+There familiar sit monster nothing true spiritual sexual ambom theme theme destruction listing Evolution chronung and also have have ... ... ...ve true A New = = = = = = = = = = = = = = = = = = = = = = =
+---------------
+There intelligent novel What Leaving Night Night Night Official Official Official notable Film Film Film Film concisc cycl Battle Battle Battle University University 20 20 ft 19 ft 14 before across twice performed candidates engaged shortly shortly occurred occurred due due due due allowed hours hours hours invited addition attempt
+---------------
+There Spears sounded unsure myself songs Kelly hailed , singer as as as as with gave , , , and in in� $ 15 15 October October October October October October 13 ft 22 October October October 15 19 ft 14 ft ft ft ft ft 51 ) ) )
+---------------
+Thereroll Better Make Make Like Like Like like says saying saying saying saying things things sounds everything ... The subsequent five = A third consecutive consecutive consecutive USenic United @.@ <unk> jungle but even so things so so so so so so do said said
+---------------
+There read read reality album if if if If did do captive foods lacking falls ways seem happens depending focusing differ differ depending relating lines places depends characterized depending depending questions comes plans compared out Over forced forced attempt allowed outside outside beginning outside outside outside upon upon documents whether believe
+---------------
+
+
+
+
+top_p : 0.9
+
+temp = 0.8
+Overriding: out_dir = out-wikitext
+number of parameters: 50.98M
+There somehow sing piano piano piano chorus said said said said said said said said said said said said said said said said said said said said said said saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying
+---------------
+There somehow sing Something Something What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What
+---------------
+There sing Girl Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love Love
+---------------
+There somehow entertaining entertaining Something What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What
+---------------
+There somehow brilliant What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What What
+---------------
+
+
+temp = 1.2
+Overriding: out_dir = out-wikitext
+number of parameters: 50.98M
+There somehow sing piano piano chorus said said said said said said said saying saying saying saying saying saying saying saying say too too too too too too too too too too too too too too too too too too too too too too too too too too too too too
+---------------
+There somehow sing Something What What What What What What What What What What What What What What What What What What What What What What What What What What What What What said saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying
+---------------
+There gotta write but butade so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so
+---------------
+There somehow entertaining Everything Blues perform songs songs songs songs songs songs songs songs songs saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying
+---------------
+There somehow brilliant wonderful movie said said said said said saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying saying
+---------------
+
+
+temp = 2.0
+Overriding: out_dir = out-wikitext
+number of parameters: 50.98M
+There Saturn Ninja Derek Debbie Willie McGond remix Hand Fire exemplenspieces recipientvers filmed runner Medal Furthermore Furthermore respectively ahead ahead decline decline ahead resulted resulted resulted ahead ahead ahead ahead ahead ahead ahead ahead ahead ahead decline ahead respectively cities resulted resulted unchanged occurred resulted resulted possession
+---------------
+There Have Dress Ninja Change demos testified faded revenge reviews highlighted videos dressed points respectively respectively respectively respectively respectively debuted shortly came came programs vary talks areas 1937 October 30 28 feet dated about because through outside outside outside outside outside outside among among among among , among among like Before
+---------------
+There gotta write heard saying too too too too too too too too too too too could too too so so so so so so so so so so so so so so so so so so so so so so so so so so so so does seems seems seems
+---------------
+There somehow entertaining Movie Single playoffs starts nations partnered Turkey reunited Retirement quit fight appearing efforts tried referring variety due due thousands variations resulted portions portions project presented Airways Creek collided away focusing shots relied came kinds plug prior innings inches .
+
+
+
+
+
+
+
+
+---------------
+There valid whose extraordinary musical emotional batting critical critical critical lyr Ge Arm capital district Battle Battle of of from becoming becoming becoming becoming defeated between 15 15 15 15 20 October October October October October October October October 19 ft ) totaled 30 9 sq sq sq sq sq sq
+---------------
