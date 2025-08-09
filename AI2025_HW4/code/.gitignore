@@ -10,3 +10,5 @@ __pycache__/
 input.txt
 env/
 venv/
+\n+# Allow specific large dataset binaries to be tracked via Git LFS
+!data/wikitext_large/train.bin

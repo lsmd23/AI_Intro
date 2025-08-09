@@ -2,3 +2,6 @@ data/
 out/
 __pycache__/
 DS_Store
+\n+# Allow specific large MNIST raw files to be tracked via Git LFS
+!data/**/*-idx3-ubyte
+!data/**/*-idx1-ubyte
